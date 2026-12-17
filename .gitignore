@@ -16,6 +16,8 @@ DATA/users.txt
 !pages/
 !pages/*.py
 
+!*.png
+
 !tests/
 !tests/*.py
 

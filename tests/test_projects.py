@@ -11,7 +11,7 @@ from app_model.records import (
     search_records,
     update_record,
 )
-from app_model.schema import create_users_table
+from app_model.schema import create_user_table
 from app_model.users import login_user, register_user
 
 
@@ -45,7 +45,7 @@ def db_conn(tmp_path):
     ).to_csv(csv_path, index=False)
 
     conn = connect_database(db_path)
-    create_users_table(conn)
+    create_user_table(conn)
     load_csv(conn, csv_path)
     yield conn
     conn.close()

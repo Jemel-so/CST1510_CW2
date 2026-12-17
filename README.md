@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://link-to-video) 
+[Demo Video](CST1510 CW2 video.mp4) 
 
 <img src="image.png" alt="Dashboard screenshot" width="800">
 
@@ -43,7 +43,7 @@ This web application fetches country-level COVID-19 statistics into a local SQLi
 **Prerequisites:** Python 3.11+ and Git.
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/Jemel-so/CST1510_CW2.git
 cd your-repo
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -66,9 +66,9 @@ API_KEY = "your-key-here"
 1. **Register** a new account and **log in**.
 2. Open the **Data** page to explore, filter and chart the data.
 3. Add, edit or delete records.
-4. Open the **Chat AI** page to ask questions about the data.
+4. Open the **Ask AI** page to ask questions about the data.
 
-<img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
+<img src="(image-1.png)" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
 
 ## Project Structure
 
@@ -100,23 +100,15 @@ CST1510_CW2/
 - API keys are kept in `.streamlit/secrets.toml`, which is listed in `.gitignore`.
 - Protected pages check `st.session_state` and redirect logged-out users to the login page.
 
-## Deployment (optional)
 
-To deploy on **Streamlit Community Cloud**:
-
-1. Push the repository to GitHub.
-2. Create a new app at [share.streamlit.io](https://share.streamlit.io) and select `main.py`.
-3. Paste the contents of `secrets.toml` under *Settings → Secrets*.
-
-*If you do not deploy, delete this section and the Live App link above.*
 
 ## Author
 
-**Jemel Gosling-Morgan** · M01115986 · [GitHub](https://github.com/your-username)
+**Jemel Gosling-Morgan** · M01115986 · [GitHub](https://github.com/jemel-so)
 Built for **CST1510**, Middlesex University.
 
 ## Acknowledgements
 
-- **Data:** *name and link to the data source*
+- **Data:** (https://disease.sh/v3/covid-19/countries)*#
 - **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html),  [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/)
 - **Generative AI:**Not used
