@@ -121,4 +121,5 @@ Built for **CST1510**, Middlesex University.
 
 - **Data:** [disease.sh COVID-19 API](https://disease.sh/v3/covid-19/countries)
 - **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html),  [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/)
-- **Generative AI:**Not used
+- **Generative AI:**In-app AI feature:** The Ask AI page (`app_model/ai.py`) integrates the Google Gemini API (`gemini-3.5-flash-lite`) via the `google-genai` SDK to answer user questions about the dataset.
+- **Development assistance:** Google Gemini was used during development for debugging `pytest` import errors
